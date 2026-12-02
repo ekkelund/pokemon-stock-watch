@@ -1,5 +1,6 @@
 {
   "_heartbeat": "2026-11-30",
+  "_stopped_notified": true,
   "etb30-bilka": {
     "last_diagnostic": "2026-11-30T13:48:28.398054+01:00",
     "method": "none",
